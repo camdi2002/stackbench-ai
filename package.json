@@ -1,0 +1,13 @@
+{
+  "name": "ai-tools-affiliate-hub",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node --experimental-strip-types src/build.ts",
+    "social": "node --experimental-strip-types src/generate-social.ts",
+    "new-article": "node --experimental-strip-types src/generate-article.ts",
+    "serve": "node --experimental-strip-types src/serve.ts",
+    "test": "node --experimental-strip-types --test tests/build.test.ts"
+  }
+}

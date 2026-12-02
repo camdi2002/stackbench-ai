@@ -1,0 +1,32 @@
+{
+  "slug": "notion-vs-clickup-for-solo-builders-2026",
+  "title": "Why Notion + Make.com Is the Ultimate Solo Builder Operating System in 2026",
+  "metaDescription": "How indie hackers and content publishers turn Notion into an automated CMS, affiliate CRM, and AI publishing queue with Make.com and n8n.",
+  "category": "Productivity",
+  "publishedAt": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "readTime": "5 min read",
+  "featuredTools": ["notion", "make", "n8n"],
+  "quickVerdict": "Notion gives solo builders a single source of truth for content calendars, keyword research, and affiliate links—while Make.com or n8n turns every Notion status change into automated publishing actions.",
+  "comparisonRows": [
+    { "feature": "Primary Role", "values": ["Relational workspace & CMS", "Visual SaaS automation", "Developer AI automation"] },
+    { "feature": "Free Tier", "values": ["Generous unlimited pages", "1,000 ops/month", "Unlimited (self-hosted)"] },
+    { "feature": "API & Webhooks", "values": ["Official Notion REST API", "Native Notion trigger/actions", "Native Notion + AI nodes"] }
+  ],
+  "sections": [
+    {
+      "heading": "One Database for Keywords, Drafts, and Affiliate Tracking",
+      "body": "Spreadsheets break down once you juggle keyword clusters, article drafts, social clips, and affiliate signup statuses. A single Notion database with linked views lets you see which posts need updates, which links are active, and which topics drive the most clicks."
+    },
+    {
+      "heading": "Triggering Content Distribution Automatically",
+      "body": "When you flip a page status in Notion from 'Draft' to 'Ready', Make.com or n8n can automatically draft your X thread, generate a voiceover script, and push a notification to Telegram—eliminating manual copy-pasting."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Notion's Free plan enough for a solo affiliate site?",
+      "a": "Yes—the Free plan supports unlimited pages and blocks for an individual builder. Upgrading to Plus ($10/mo) unlocks unlimited file uploads, longer version history, and custom sites."
+    }
+  ]
+}

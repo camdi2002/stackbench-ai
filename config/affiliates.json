@@ -1,0 +1,185 @@
+{
+  "siteName": "StackBench AI",
+  "tagline": "Independent Benchmarks & Comparisons of AI, Automation & Cloud Tools for Builders",
+  "siteUrl": "https://camdi2002.github.io/stackbench-ai",
+  "contactEmail": "hello@stackbench.example.com",
+  "author": "StackBench Editorial Team",
+  "affiliates": [
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs",
+      "category": "AI Voice",
+      "tagline": "Ultra-realistic AI voice synthesis, dubbing, and conversational audio API",
+      "pricing": "Free tier · Starter $5/mo · Creator $22/mo",
+      "commission": "22% recurring for 12 months",
+      "network": "PartnerStack",
+      "signupUrl": "https://try.elevenlabs.io/partner",
+      "affiliateUrl": "https://elevenlabs.io/?ref=YOUR_ELEVENLABS_ID",
+      "rating": 4.9,
+      "bestFor": "YouTube creators, SaaS audio apps, multilingual dubbing",
+      "pros": [
+        "Most natural English and multilingual prosody on the market",
+        "Low-latency WebSocket API for real-time voice agents",
+        "Instant voice cloning with minimal audio samples"
+      ],
+      "cons": [
+        "Character credits burn quickly during heavy iteration",
+        "Commercial rights require paid Starter plan or above"
+      ]
+    },
+    {
+      "id": "make",
+      "name": "Make.com",
+      "category": "Automation",
+      "tagline": "Visual no-code workflow automation connecting 2,000+ apps and AI models",
+      "pricing": "Free (1,000 ops) · Core $9/mo · Pro $16/mo",
+      "commission": "20% recurring for 24 months",
+      "network": "PartnerStack",
+      "signupUrl": "https://www.make.com/en/partners-directory/affiliates",
+      "affiliateUrl": "https://www.make.com/en/register?pc=YOUR_MAKE_ID",
+      "rating": 4.8,
+      "bestFor": "Agencies and solo builders automating multi-step AI pipelines",
+      "pros": [
+        "Dramatically cheaper per operation than Zapier",
+        "Visual branching, routers, iterators, and error handlers",
+        "Native OpenAI, Anthropic, Google Gemini, and HTTP modules"
+      ],
+      "cons": [
+        "Steeper learning curve than simple 2-step Zapier zaps",
+        "Complex JSON parsing still needs light expression syntax"
+      ]
+    },
+    {
+      "id": "n8n",
+      "name": "n8n Cloud",
+      "category": "Automation",
+      "tagline": "Fair-code workflow automation with native LangChain AI agent nodes",
+      "pricing": "Self-hosted Free · Cloud Starter €20/mo",
+      "commission": "30% recurring for 12 months",
+      "network": "PartnerStack",
+      "signupUrl": "https://n8n.io/affiliates/",
+      "affiliateUrl": "https://n8n.io/?ref=YOUR_N8N_ID",
+      "rating": 4.8,
+      "bestFor": "Developers building self-hostable AI agents and webhooks",
+      "pros": [
+        "Full JavaScript/Python code nodes inside visual workflows",
+        "Built-in AI Agent, vector store, and memory nodes",
+        "Self-host option eliminates per-task vendor lock-in"
+      ],
+      "cons": [
+        "Self-hosting requires managing your own VPS and updates",
+        "Smaller pre-built SaaS connector catalog than Zapier"
+      ]
+    },
+    {
+      "id": "hostinger",
+      "name": "Hostinger VPS",
+      "category": "Cloud & VPS",
+      "tagline": "High-value KVM VPS hosting with 1-click Docker, n8n, and Node/Python templates",
+      "pricing": "KVM 1 from $4.99/mo · KVM 2 from $6.99/mo",
+      "commission": "Up to 40% per sale ($20-$100+)",
+      "network": "Direct / Impact",
+      "signupUrl": "https://www.hostinger.com/affiliates",
+      "affiliateUrl": "https://www.hostinger.com/vps-hosting?REFERRALCODE=YOUR_HOSTINGER_ID",
+      "rating": 4.7,
+      "bestFor": "24/7 AI bots, self-hosted n8n, and low-cost side projects",
+      "pros": [
+        "NVMe storage and generous bandwidth at entry-level pricing",
+        "1-click templates for n8n, Docker, and Ubuntu",
+        "Clean browser-based firewall and snapshot backups"
+      ],
+      "cons": [
+        "Renewal pricing is higher than introductory term",
+        "No hourly billing compared to Vultr or DigitalOcean"
+      ]
+    },
+    {
+      "id": "vultr",
+      "name": "Vultr Cloud",
+      "category": "Cloud & VPS",
+      "tagline": "Global hourly cloud compute & GPU instances across 32 data centers",
+      "pricing": "Cloud Compute from $5/mo · High Frequency $6/mo",
+      "commission": "$100 per qualified new customer / 25% recurring",
+      "network": "Direct / Impact",
+      "signupUrl": "https://www.vultr.com/affiliate/",
+      "affiliateUrl": "https://www.vultr.com/?ref=YOUR_VULTR_ID",
+      "rating": 4.7,
+      "bestFor": "Developers needing hourly billing, API provisioning, and global latency",
+      "pros": [
+        "32 global regions including Singapore, Tokyo, US, and EU",
+        "True hourly billing with instant spin-up and teardown",
+        "Dedicated Cloud GPU options for open-source LLMs"
+      ],
+      "cons": [
+        "Unhelpful for beginners who expect managed cPanel hosting",
+        "Egress overage fees apply if you exceed monthly allocation"
+      ]
+    },
+    {
+      "id": "heygen",
+      "name": "HeyGen",
+      "category": "AI Video",
+      "tagline": "AI avatar video generation, lip-synced translation, and marketing reels",
+      "pricing": "Free tier · Creator $29/mo · Team $39/seat",
+      "commission": "20% recurring for 12 months",
+      "network": "FirstPromoter",
+      "signupUrl": "https://www.heygen.com/affiliate",
+      "affiliateUrl": "https://app.heygen.com/guest?sid=YOUR_HEYGEN_ID",
+      "rating": 4.8,
+      "bestFor": "Faceless YouTube channels, SaaS demos, and localized ad creatives",
+      "pros": [
+        "Industry-leading facial expressions and lip-sync accuracy",
+        "Video Translate clones your voice into 40+ languages",
+        "API supports automated programmatic video creation"
+      ],
+      "cons": [
+        "Higher-resolution 4K exports require pricier tiers",
+        "Rendering queue can slow down during peak US hours"
+      ]
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "category": "Productivity",
+      "tagline": "All-in-one docs, relational databases, and integrated Notion AI workspace",
+      "pricing": "Free · Plus $10/mo · Business $15/mo",
+      "commission": "50% of first-year revenue",
+      "network": "PartnerStack",
+      "signupUrl": "https://www.notion.so/affiliates",
+      "affiliateUrl": "https://affiliate.notion.so/YOUR_NOTION_ID",
+      "rating": 4.8,
+      "bestFor": "Solo founders, content pipelines, and startup operating systems",
+      "pros": [
+        "Flexible relational databases replace multiple paid SaaS tools",
+        "Massive ecosystem of templates and API automations",
+        "Generous 50% first-year affiliate commission"
+      ],
+      "cons": [
+        "Offline editing remains weaker than local-first apps",
+        "Large databases with heavy rollups can lag on mobile"
+      ]
+    },
+    {
+      "id": "nordvpn",
+      "name": "NordVPN",
+      "category": "Security & VPN",
+      "tagline": "High-speed WireGuard (NordLynx) VPN & Meshnet for remote developers",
+      "pricing": "From $3.09/mo (2-year plan)",
+      "commission": "30%-40% new signups + 30% renewals",
+      "network": "CJ Affiliate / Direct",
+      "signupUrl": "https://nordvpn.com/affiliate/",
+      "affiliateUrl": "https://go.nordvpn.net/aff_c?offer_id=15&aff_id=YOUR_NORDVPN_ID",
+      "rating": 4.7,
+      "bestFor": "Remote engineers, public Wi-Fi security, and Meshnet private tunnels",
+      "pros": [
+        "Fastest WireGuard-based NordLynx throughput in independent tests",
+        "Free Meshnet lets you route traffic securely between your own machines",
+        "Independently audited no-logs policy"
+      ],
+      "cons": [
+        "Best pricing requires a 2-year upfront commitment",
+        "Linux client is primarily CLI-driven"
+      ]
+    }
+  ]
+}
